@@ -1,0 +1,28 @@
+{
+  "year": 2026,
+  "month": 12,
+  "monthName": "December",
+  "scrapedAt": "2026-12-01T02:59:36.001Z",
+  "movies": [
+    {
+      "id": "tt27419420",
+      "type": "movie",
+      "name": "Street Fighter",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/S/Street-Fighter-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-01",
+      "_releaseTimestamp": 1796083200000
+    },
+    {
+      "id": "tt28535715",
+      "type": "movie",
+      "name": "Whalefall",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/W/Whalefall-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-01",
+      "_releaseTimestamp": 1796083200000
+    }
+  ]
+}
