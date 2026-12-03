@@ -2,7 +2,7 @@
   "year": 2026,
   "month": 12,
   "monthName": "December",
-  "scrapedAt": "2026-12-01T02:59:36.001Z",
+  "scrapedAt": "2026-12-03T03:27:35.674Z",
   "movies": [
     {
       "id": "tt27419420",
@@ -19,6 +19,26 @@
       "type": "movie",
       "name": "Whalefall",
       "poster": "https://www.dvdsreleasedates.com/posters/110/W/Whalefall-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-01",
+      "_releaseTimestamp": 1796083200000
+    },
+    {
+      "id": "tt42588704",
+      "type": "movie",
+      "name": "Christmas at the Kringles",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/C/Christmas-at-the-Kringles-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-01",
+      "_releaseTimestamp": 1796083200000
+    },
+    {
+      "id": "tt31456607",
+      "type": "movie",
+      "name": "Trust Me, I'm a Doctor",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/T/Trust-Me,-Im-a-Doctor-2026.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
       "_releaseDate": "2026-12-01",
