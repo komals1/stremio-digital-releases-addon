@@ -2,8 +2,88 @@
   "year": 2026,
   "month": 12,
   "monthName": "December",
-  "scrapedAt": "2026-12-12T17:03:08.257Z",
+  "scrapedAt": "2026-12-16T20:22:17.108Z",
   "movies": [
+    {
+      "id": "tt11995650",
+      "type": "movie",
+      "name": "I Play Rocky",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/I/I-Play-Rocky-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-15",
+      "_releaseTimestamp": 1797292800000
+    },
+    {
+      "id": "tt17055444",
+      "type": "movie",
+      "name": "Hershey",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/H/Hershey-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-15",
+      "_releaseTimestamp": 1797292800000
+    },
+    {
+      "id": "tt34385689",
+      "type": "movie",
+      "name": "Paper Tiger",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/P/Paper-Tiger-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-15",
+      "_releaseTimestamp": 1797292800000
+    },
+    {
+      "id": "tt36482679",
+      "type": "movie",
+      "name": "The Only Living Pickpocket in New York",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/T/The-Only-Living-Pickpocket-in-New-York-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-15",
+      "_releaseTimestamp": 1797292800000
+    },
+    {
+      "id": "tt34374553",
+      "type": "movie",
+      "name": "Victorian Psycho",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/V/Victorian-Psycho-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-15",
+      "_releaseTimestamp": 1797292800000
+    },
+    {
+      "id": "tt38807532",
+      "type": "movie",
+      "name": "Batman: Knightfall Part 2: Knightquest",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/B/Batman-Knightfall-Part-2-Knightquest-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-15",
+      "_releaseTimestamp": 1797292800000
+    },
+    {
+      "id": "tt42192423",
+      "type": "movie",
+      "name": "You Can't Leave",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/Y/You-Cant-Leave-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-15",
+      "_releaseTimestamp": 1797292800000
+    },
+    {
+      "id": "tt26446095",
+      "type": "movie",
+      "name": "Space Cadet",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/S/Space-Cadet-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-11",
+      "_releaseTimestamp": 1796947200000
+    },
     {
       "id": "tt34890576",
       "type": "movie",
