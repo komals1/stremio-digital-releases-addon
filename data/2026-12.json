@@ -2,8 +2,18 @@
   "year": 2026,
   "month": 12,
   "monthName": "December",
-  "scrapedAt": "2026-12-16T20:22:17.108Z",
+  "scrapedAt": "2026-12-18T22:50:34.487Z",
   "movies": [
+    {
+      "id": "tt32569057",
+      "type": "movie",
+      "name": "Mother's Pride",
+      "poster": "https://www.dvdsreleasedates.com/images/movies/M/Mothers-Pride-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-18",
+      "_releaseTimestamp": 1797552000000
+    },
     {
       "id": "tt11995650",
       "type": "movie",
