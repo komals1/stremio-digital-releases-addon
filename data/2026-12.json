@@ -2,13 +2,53 @@
   "year": 2026,
   "month": 12,
   "monthName": "December",
-  "scrapedAt": "2026-12-20T23:03:43.410Z",
+  "scrapedAt": "2026-12-26T18:29:42.447Z",
   "movies": [
+    {
+      "id": "tt38686316",
+      "type": "movie",
+      "name": "Ghost Soldier",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/G/Ghost-Soldier-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-26",
+      "_releaseTimestamp": 1798243200000
+    },
+    {
+      "id": "tt2321555",
+      "type": "movie",
+      "name": "The Cat in the Hat",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/T/The-Cat-in-the-Hat-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-22",
+      "_releaseTimestamp": 1797897600000
+    },
+    {
+      "id": "tt38058097",
+      "type": "movie",
+      "name": "Club Kid",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/C/Club-Kid-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-22",
+      "_releaseTimestamp": 1797897600000
+    },
+    {
+      "id": "tt31179962",
+      "type": "movie",
+      "name": "Jimmy",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/J/Jimmy-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-22",
+      "_releaseTimestamp": 1797897600000
+    },
     {
       "id": "tt32569057",
       "type": "movie",
       "name": "Mother's Pride",
-      "poster": "https://www.dvdsreleasedates.com/images/movies/M/Mothers-Pride-2026.jpg",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/M/Mothers-Pride-2026.jpg",
       "posterShape": "poster",
       "releaseInfo": "2026",
       "_releaseDate": "2026-12-18",
