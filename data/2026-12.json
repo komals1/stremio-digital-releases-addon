@@ -2,8 +2,48 @@
   "year": 2026,
   "month": 12,
   "monthName": "December",
-  "scrapedAt": "2026-12-26T18:29:42.447Z",
+  "scrapedAt": "2026-12-29T04:31:11.757Z",
   "movies": [
+    {
+      "id": "tt34966140",
+      "type": "movie",
+      "name": "Focker In-Law",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/F/Focker-In-Law-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-29",
+      "_releaseTimestamp": 1798502400000
+    },
+    {
+      "id": "tt38773219",
+      "type": "movie",
+      "name": "Ebenezer",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/E/Ebenezer-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-29",
+      "_releaseTimestamp": 1798502400000
+    },
+    {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/D/Digger-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-29",
+      "_releaseTimestamp": 1798502400000
+    },
+    {
+      "id": "tt32558705",
+      "type": "movie",
+      "name": "The Hunger Games: Sunrise on the Reaping",
+      "poster": "https://www.dvdsreleasedates.com/posters/110/T/The-Hunger-Games-Sunrise-on-the-Reaping-2026.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "_releaseDate": "2026-12-28",
+      "_releaseTimestamp": 1798416000000
+    },
     {
       "id": "tt38686316",
       "type": "movie",
